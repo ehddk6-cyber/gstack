@@ -1,12 +1,12 @@
----
-name: qa-only
+name: QA 보고 전용
 version: 1.0.0
 description: |
-  Report-only QA testing. Systematically tests a web application and produces a
-  structured report with health score, screenshots, and repro steps — but never
-  fixes anything. Use when asked to "just report bugs", "qa report only", or
-  "test but don't fix". For the full test-fix-verify loop, use /qa instead.
-  Proactively suggest when the user wants a bug report without any code changes.
+  수정 없이 보고서만 만드는 QA 테스트입니다. 웹 애플리케이션을 체계적으로
+  테스트하고, 상태 점수·스크린샷·재현 단계가 포함된 구조화된 보고서를
+  생성하지만 어떤 것도 고치지는 않습니다.
+  "just report bugs", "qa report only", "test but don't fix" 요청에 사용합니다.
+  테스트-수정-검증 전체 루프가 필요하면 `/qa`를 사용합니다.
+  코드 변경 없이 버그 보고서만 원할 때 먼저 제안합니다.
 allowed-tools:
   - Bash
   - Read

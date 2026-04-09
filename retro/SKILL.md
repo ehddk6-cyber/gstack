@@ -1,12 +1,11 @@
----
-name: retro
+name: 주간 회고
 version: 2.0.0
 description: |
-  Weekly engineering retrospective. Analyzes commit history, work patterns,
-  and code quality metrics with persistent history and trend tracking.
-  Team-aware: breaks down per-person contributions with praise and growth areas.
-  Use when asked to "weekly retro", "what did we ship", or "engineering retrospective".
-  Proactively suggest at the end of a work week or sprint.
+  주간 엔지니어링 회고입니다. 커밋 이력, 작업 패턴, 코드 품질 지표를
+  지속적으로 추적하고, 추세까지 분석합니다. 팀 단위로 개인별 기여도, 칭찬할 점,
+  성장 포인트도 나눠 봅니다.
+  "weekly retro", "what did we ship", "engineering retrospective" 요청에
+  사용합니다. 주간 업무가 끝나거나 스프린트 종료 시 먼저 제안합니다.
 allowed-tools:
   - Bash
   - Read

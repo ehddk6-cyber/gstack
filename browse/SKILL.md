@@ -1,13 +1,13 @@
----
-name: browse
+name: 브라우저 QA
 version: 1.1.0
 description: |
-  Fast headless browser for QA testing and site dogfooding. Navigate any URL, interact with
-  elements, verify page state, diff before/after actions, take annotated screenshots, check
-  responsive layouts, test forms and uploads, handle dialogs, and assert element states.
-  ~100ms per command. Use when you need to test a feature, verify a deployment, dogfood a
-  user flow, or file a bug with evidence. Use when asked to "open in browser", "test the
-  site", "take a screenshot", or "dogfood this".
+  QA 테스트와 자체 검증을 위한 빠른 헤드리스 브라우저입니다. 임의의 URL로
+  이동하고, 요소와 상호작용하며, 페이지 상태를 확인하고, 작업 전후를 비교하고,
+  주석이 달린 스크린샷을 찍고, 반응형 레이아웃·폼·업로드·다이얼로그를
+  점검합니다. 명령당 약 100ms 수준으로 동작합니다.
+  기능 테스트, 배포 검증, 실제 사용자 흐름 검증, 근거가 있는 버그 제보에
+  사용합니다. "open in browser", "test the site", "take a screenshot",
+  "dogfood this" 요청에 사용합니다.
 allowed-tools:
   - Bash
   - Read

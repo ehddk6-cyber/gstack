@@ -1,15 +1,14 @@
----
-name: autoplan
+name: 자동 리뷰
 version: 1.0.0
 description: |
-  Auto-review pipeline — reads the full CEO, design, and eng review skills from disk
-  and runs them sequentially with auto-decisions using 6 decision principles. Surfaces
-  taste decisions (close approaches, borderline scope, codex disagreements) at a final
-  approval gate. One command, fully reviewed plan out.
-  Use when asked to "auto review", "autoplan", "run all reviews", "review this plan
-  automatically", or "make the decisions for me".
-  Proactively suggest when the user has a plan file and wants to run the full review
-  gauntlet without answering 15-30 intermediate questions.
+  CEO, 디자인, 엔지니어링 리뷰 스킬을 모두 읽어 순차 실행하는 자동 검토
+  파이프라인입니다. 6가지 의사결정 원칙으로 자동 판정을 내리고, 애매한
+  범위나 취향 판단, Codex와의 의견 차이는 최종 승인 단계에서 드러냅니다.
+  한 번의 실행으로 검토가 끝난 계획을 반환합니다.
+  "auto review", "autoplan", "run all reviews", "review this plan automatically",
+  "make the decisions for me" 요청에 사용합니다.
+  계획 파일이 있고, 중간 질문 15~30개 없이 전체 검토 절차를 돌리고 싶을 때
+  먼저 제안합니다.
 benefits-from: [office-hours]
 allowed-tools:
   - Bash

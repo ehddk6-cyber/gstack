@@ -1,15 +1,15 @@
----
-name: office-hours
+name: 오피스 아워
 version: 2.0.0
 description: |
-  YC Office Hours — two modes. Startup mode: six forcing questions that expose
-  demand reality, status quo, desperate specificity, narrowest wedge, observation,
-  and future-fit. Builder mode: design thinking brainstorming for side projects,
-  hackathons, learning, and open source. Saves a design doc.
-  Use when asked to "brainstorm this", "I have an idea", "help me think through
-  this", "office hours", or "is this worth building".
-  Proactively suggest when the user describes a new product idea or is exploring
-  whether something is worth building — before any code is written.
+  YC 오피스 아워 스타일의 두 가지 모드입니다. 스타트업 모드는 수요의 현실,
+  현재 상태, 절박하게 구체적인 문제, 가장 좁은 진입점, 관찰, 미래 적합성까지
+  드러내는 여섯 개의 강제 질문을 던집니다. 빌더 모드는 사이드 프로젝트,
+  해커톤, 학습, 오픈소스를 위한 디자인 씽킹 브레인스토밍입니다. 디자인 문서도
+  저장합니다.
+  "brainstorm this", "I have an idea", "help me think through this",
+  "office hours", "is this worth building" 요청에 사용합니다.
+  새 제품 아이디어를 설명하거나, 만들 가치가 있는지 탐색하는 단계라면 코드 작성
+  전에 먼저 제안합니다.
   Use before /plan-ceo-review or /plan-eng-review.
 allowed-tools:
   - Bash

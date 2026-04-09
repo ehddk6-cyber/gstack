@@ -1,13 +1,13 @@
----
-name: plan-eng-review
+name: 엔지니어링 계획 검토
 version: 1.0.0
 description: |
-  Eng manager-mode plan review. Lock in the execution plan — architecture,
-  data flow, diagrams, edge cases, test coverage, performance. Walks through
-  issues interactively with opinionated recommendations. Use when asked to
-  "review the architecture", "engineering review", or "lock in the plan".
-  Proactively suggest when the user has a plan or design doc and is about to
-  start coding — to catch architecture issues before implementation.
+  엔지니어링 매니저 관점의 계획 검토입니다. 아키텍처, 데이터 흐름, 다이어그램,
+  엣지 케이스, 테스트 범위, 성능까지 실행 계획을 확정합니다. 문제를 상호작용
+  방식으로 짚고, 의견이 분명한 추천을 제공합니다.
+  "review the architecture", "engineering review", "lock in the plan"
+  요청에 사용합니다.
+  계획이나 설계 문서를 갖고 이제 코딩을 시작하려는 시점이라면, 구현 전에
+  아키텍처 문제를 잡기 위해 먼저 제안합니다.
 benefits-from: [office-hours]
 allowed-tools:
   - Read

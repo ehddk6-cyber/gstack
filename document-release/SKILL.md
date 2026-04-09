@@ -1,12 +1,12 @@
----
-name: document-release
+name: 문서 릴리스
 version: 1.0.0
 description: |
-  Post-ship documentation update. Reads all project docs, cross-references the
-  diff, updates README/ARCHITECTURE/CONTRIBUTING/CLAUDE.md to match what shipped,
-  polishes CHANGELOG voice, cleans up TODOS, and optionally bumps VERSION. Use when
-  asked to "update the docs", "sync documentation", or "post-ship docs".
-  Proactively suggest after a PR is merged or code is shipped.
+  배포 후 문서를 업데이트합니다. 프로젝트 문서를 모두 읽고 diff와 대조한 뒤,
+  `README`/`ARCHITECTURE`/`CONTRIBUTING`/`CLAUDE.md`를 실제 배포 내용에 맞게
+  정리합니다. `CHANGELOG` 문체를 다듬고, TODO를 정리하고, 필요하면 VERSION도
+  올립니다.
+  "update the docs", "sync documentation", "post-ship docs" 요청에 사용합니다.
+  PR이 머지되었거나 코드가 배포된 뒤 먼저 제안합니다.
 allowed-tools:
   - Bash
   - Read

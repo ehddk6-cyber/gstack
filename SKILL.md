@@ -1,19 +1,20 @@
----
-name: gstack
+name: 지스택
 version: 1.1.0
 description: |
-  Fast headless browser for QA testing and site dogfooding. Navigate pages, interact with
-  elements, verify state, diff before/after, take annotated screenshots, test responsive
-  layouts, forms, uploads, dialogs, and capture bug evidence. Use when asked to open or
-  test a site, verify a deployment, dogfood a user flow, or file a bug with screenshots.
-  Also suggest adjacent gstack skills by stage: brainstorm /office-hours; strategy
-  /plan-ceo-review; architecture /plan-eng-review; design /plan-design-review or
-  /design-consultation; auto-review /autoplan; debugging /investigate; QA /qa; code review
-  /review; visual audit /design-review; shipping /ship; docs /document-release; retro
-  /retro; second opinion /codex; prod safety /careful or /guard; scoped edits /freeze or
-  /unfreeze; gstack upgrades /gstack-upgrade. If the user opts out of suggestions, stop
-  and run gstack-config set proactive false; if they opt back in, run gstack-config set
-  proactive true.
+  QA 테스트와 자체 검증을 위한 빠른 헤드리스 브라우저입니다. 페이지를 이동하고,
+  요소와 상호작용하며, 상태를 확인하고, 전후 diff를 보고, 주석이 달린
+  스크린샷을 찍고, 반응형 레이아웃·폼·업로드·다이얼로그를 점검하며, 버그
+  증거를 남깁니다. 사이트를 열어보거나 테스트해 달라는 요청, 배포 검증,
+  사용자 흐름 자체 검증, 스크린샷이 포함된 버그 제보에 사용합니다.
+  단계별로 다음 관련 스킬도 제안합니다: 브레인스토밍 `/office-hours`; 전략
+  `/plan-ceo-review`; 아키텍처 `/plan-eng-review`; 디자인 `/plan-design-review`
+  또는 `/design-consultation`; 자동 검토 `/autoplan`; 디버깅 `/investigate`;
+  QA `/qa`; 코드 리뷰 `/review`; 시각 점검 `/design-review`; 배포 `/ship`;
+  문서 `/document-release`; 회고 `/retro`; 두 번째 의견 `/codex`; 운영 안전
+  `/careful` 또는 `/guard`; 범위 제한 편집 `/freeze` 또는 `/unfreeze`;
+  gstack 업그레이드 `/gstack-upgrade`.
+  사용자가 추천을 원치 않으면 `gstack-config set proactive false`를 실행하고,
+  다시 원하면 `gstack-config set proactive true`를 실행합니다.
 allowed-tools:
   - Bash
   - Read

@@ -1,12 +1,12 @@
----
-name: codex
+name: Codex
 version: 1.0.0
 description: |
-  OpenAI Codex CLI wrapper — three modes. Code review: independent diff review via
-  codex review with pass/fail gate. Challenge: adversarial mode that tries to break
-  your code. Consult: ask codex anything with session continuity for follow-ups.
-  The "200 IQ autistic developer" second opinion. Use when asked to "codex review",
-  "codex challenge", "ask codex", "second opinion", or "consult codex".
+  OpenAI Codex CLI 래퍼입니다. 세 가지 모드를 제공합니다. Code review는
+  `codex review`로 독립적인 diff 검토를 수행하고 합격/불합격 기준을 둡니다.
+  Challenge는 코드를 깨보려는 적대적 모드입니다. Consult는 세션 연속성을
+  유지한 채 Codex에 무엇이든 묻는 모드입니다.
+  "codex review", "codex challenge", "ask codex", "second opinion",
+  "consult codex" 요청에 사용합니다.
 allowed-tools:
   - Bash
   - Read

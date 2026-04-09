@@ -1,12 +1,12 @@
----
-name: careful
+name: 안전 가드
 version: 0.1.0
 description: |
-  Safety guardrails for destructive commands. Warns before rm -rf, DROP TABLE,
-  force-push, git reset --hard, kubectl delete, and similar destructive operations.
-  User can override each warning. Use when touching prod, debugging live systems,
-  or working in a shared environment. Use when asked to "be careful", "safety mode",
-  "prod mode", or "careful mode".
+  파괴적인 명령에 대한 안전 가드레일입니다. `rm -rf`, `DROP TABLE`,
+  force-push, `git reset --hard`, `kubectl delete` 같은 위험한 작업 전에 경고합니다.
+  사용자는 각 경고를 덮어쓸 수 있습니다.
+  운영 환경을 다루거나, 라이브 시스템을 디버깅하거나, 공유 환경에서 작업할 때
+  사용합니다. "be careful", "safety mode", "prod mode", "careful mode"
+  요청에 사용합니다.
 allowed-tools:
   - Bash
   - Read

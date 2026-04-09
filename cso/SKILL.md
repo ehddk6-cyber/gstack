@@ -1,11 +1,11 @@
----
-name: cso
+name: CSO 보안 점검
 version: 1.0.0
 description: |
-  Chief Security Officer mode. Performs OWASP Top 10 audit, STRIDE threat modeling,
-  attack surface analysis, auth flow verification, secret detection, dependency CVE
-  scanning, supply chain risk assessment, and data classification review.
-  Use when: "security audit", "threat model", "pentest review", "OWASP", "CSO review".
+  Chief Security Officer 모드입니다. OWASP Top 10 감사, STRIDE 위협 모델링,
+  공격 표면 분석, 인증 흐름 검증, 비밀정보 탐지, 의존성 CVE 스캔, 공급망 위험
+  평가, 데이터 분류 검토를 수행합니다.
+  "security audit", "threat model", "pentest review", "OWASP", "CSO review"
+  요청에 사용합니다.
 allowed-tools:
   - Bash
   - Read

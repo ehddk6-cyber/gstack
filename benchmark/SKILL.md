@@ -1,12 +1,11 @@
----
-name: benchmark
+name: 성능 벤치마크
 version: 1.0.0
 description: |
-  Performance regression detection using the browse daemon. Establishes
-  baselines for page load times, Core Web Vitals, and resource sizes.
-  Compares before/after on every PR. Tracks performance trends over time.
-  Use when: "performance", "benchmark", "page speed", "lighthouse", "web vitals",
-  "bundle size", "load time".
+  browse 데몬을 사용해 성능 회귀를 감지합니다. 페이지 로드 시간, Core Web
+  Vitals, 리소스 크기의 기준선을 만들고, 모든 PR에서 전후를 비교합니다.
+  시간이 지나며 성능 추세도 추적합니다.
+  "performance", "benchmark", "page speed", "lighthouse", "web vitals",
+  "bundle size", "load time" 요청에 사용합니다.
 allowed-tools:
   - Bash
   - Read

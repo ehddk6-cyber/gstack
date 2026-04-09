@@ -1,11 +1,10 @@
----
-name: unfreeze
+name: 편집 해제
 version: 0.1.0
 description: |
-  Clear the freeze boundary set by /freeze, allowing edits to all directories
-  again. Use when you want to widen edit scope without ending the session.
-  Use when asked to "unfreeze", "unlock edits", "remove freeze", or
-  "allow all edits".
+  `/freeze`로 설정한 편집 경계를 해제해 모든 디렉터리 편집을 다시 허용합니다.
+  세션을 끝내지 않고 편집 범위를 넓히고 싶을 때 사용합니다.
+  "unfreeze", "unlock edits", "remove freeze", "allow all edits" 요청에
+  사용합니다.
 allowed-tools:
   - Bash
   - Read

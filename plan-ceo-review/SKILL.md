@@ -1,15 +1,14 @@
----
-name: plan-ceo-review
+name: CEO 관점 계획 검토
 version: 1.0.0
 description: |
-  CEO/founder-mode plan review. Rethink the problem, find the 10-star product,
-  challenge premises, expand scope when it creates a better product. Four modes:
-  SCOPE EXPANSION (dream big), SELECTIVE EXPANSION (hold scope + cherry-pick
-  expansions), HOLD SCOPE (maximum rigor), SCOPE REDUCTION (strip to essentials).
-  Use when asked to "think bigger", "expand scope", "strategy review", "rethink this",
-  or "is this ambitious enough".
-  Proactively suggest when the user is questioning scope or ambition of a plan,
-  or when the plan feels like it could be thinking bigger.
+  CEO/창업자 관점의 계획 검토입니다. 문제를 다시 보고, 10점짜리 제품을 찾고,
+  전제를 도전하며, 더 좋은 제품이 된다면 범위를 넓힙니다. 네 가지 모드가
+  있습니다: SCOPE EXPANSION(크게 보기), SELECTIVE EXPANSION(범위는 지키되
+  좋은 확장만 선택), HOLD SCOPE(최대 엄격함), SCOPE REDUCTION(핵심만 남기기).
+  "think bigger", "expand scope", "strategy review", "rethink this",
+  "is this ambitious enough" 요청에 사용합니다.
+  계획의 범위나 야심이 맞는지 고민할 때, 또는 더 크게 생각할 여지가 있을 때
+  먼저 제안합니다.
 benefits-from: [office-hours]
 allowed-tools:
   - Read

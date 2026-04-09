@@ -1,9 +1,11 @@
----
-name: ship
+name: 배포 준비
 version: 1.0.0
 description: |
-  Ship workflow: detect + merge base branch, run tests, review diff, bump VERSION, update CHANGELOG, commit, push, create PR. Use when asked to "ship", "deploy", "push to main", "create a PR", or "merge and push".
-  Proactively suggest when the user says code is ready or asks about deploying.
+  배포 워크플로입니다. base 브랜치를 감지하고 병합한 뒤, 테스트를 실행하고,
+  diff를 검토하고, VERSION을 올리고, CHANGELOG를 업데이트하고, 커밋하고,
+  푸시하고, PR을 생성합니다.
+  "ship", "deploy", "push to main", "create a PR", "merge and push"
+  요청에 사용합니다. 코드가 준비되었다고 말하거나 배포를 묻는다면 먼저 제안합니다.
 allowed-tools:
   - Bash
   - Read

@@ -1,14 +1,12 @@
----
-name: plan-design-review
+name: 디자인 계획 검토
 version: 2.0.0
 description: |
-  Designer's eye plan review — interactive, like CEO and Eng review.
-  Rates each design dimension 0-10, explains what would make it a 10,
-  then fixes the plan to get there. Works in plan mode. For live site
-  visual audits, use /design-review. Use when asked to "review the design plan"
-  or "design critique".
-  Proactively suggest when the user has a plan with UI/UX components that
-  should be reviewed before implementation.
+  CEO 및 엔지니어링 리뷰처럼 상호작용하는 디자이너 관점의 계획 검토입니다.
+  각 디자인 요소를 0~10점으로 평가하고, 10점을 만들려면 무엇이 필요한지
+  설명한 뒤, 그 수준이 되도록 계획을 다듬습니다. plan 모드에서 동작합니다.
+  실제 사이트의 시각적 점검은 `/design-review`를 사용합니다.
+  "review the design plan", "design critique" 요청에 사용합니다.
+  구현 전에 검토가 필요한 UI/UX 요소가 있는 계획이라면 먼저 제안합니다.
 allowed-tools:
   - Read
   - Edit

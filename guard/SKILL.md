@@ -1,12 +1,11 @@
----
-name: guard
+name: 안전 모드
 version: 0.1.0
 description: |
-  Full safety mode: destructive command warnings + directory-scoped edits.
-  Combines /careful (warns before rm -rf, DROP TABLE, force-push, etc.) with
-  /freeze (blocks edits outside a specified directory). Use for maximum safety
-  when touching prod or debugging live systems. Use when asked to "guard mode",
-  "full safety", "lock it down", or "maximum safety".
+  완전한 안전 모드입니다. 파괴적 명령 경고와 디렉터리 범위 편집 제한을
+  함께 제공합니다. `/careful`(경고)와 `/freeze`(경로 제한)를 결합한 모드로,
+  운영 환경을 만지거나 라이브 시스템을 디버깅할 때 최대한 안전하게 작업할 수
+  있습니다. "guard mode", "full safety", "lock it down", "maximum safety"
+  요청에 사용합니다.
 allowed-tools:
   - Bash
   - Read

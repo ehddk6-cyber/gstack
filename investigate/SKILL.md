@@ -1,13 +1,12 @@
----
-name: investigate
+name: 원인 분석
 version: 1.0.0
 description: |
-  Systematic debugging with root cause investigation. Four phases: investigate,
-  analyze, hypothesize, implement. Iron Law: no fixes without root cause.
-  Use when asked to "debug this", "fix this bug", "why is this broken",
-  "investigate this error", or "root cause analysis".
-  Proactively suggest when the user reports errors, unexpected behavior, or
-  is troubleshooting why something stopped working.
+  근본 원인 분석을 포함한 체계적인 디버깅 모드입니다. investigate, analyze,
+  hypothesize, implement의 네 단계로 진행합니다. 철칙은 원인을 찾기 전엔
+  고치지 않는 것입니다.
+  "debug this", "fix this bug", "why is this broken", "investigate this error",
+  "root cause analysis" 요청에 사용합니다. 오류나 예기치 않은 동작을 신고했거나,
+  갑자기 동작이 멈춘 이유를 찾고 있을 때 먼저 제안합니다.
 allowed-tools:
   - Bash
   - Read

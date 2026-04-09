@@ -1,15 +1,15 @@
----
-name: qa
+name: QA
 version: 2.0.0
 description: |
-  Systematically QA test a web application and fix bugs found. Runs QA testing,
-  then iteratively fixes bugs in source code, committing each fix atomically and
-  re-verifying. Use when asked to "qa", "QA", "test this site", "find bugs",
-  "test and fix", or "fix what's broken".
-  Proactively suggest when the user says a feature is ready for testing
-  or asks "does this work?". Three tiers: Quick (critical/high only),
-  Standard (+ medium), Exhaustive (+ cosmetic). Produces before/after health scores,
-  fix evidence, and a ship-readiness summary. For report-only mode, use /qa-only.
+  웹 애플리케이션을 체계적으로 QA 테스트하고 발견한 버그를 수정합니다. QA
+  테스트를 실행한 뒤 소스 코드를 반복적으로 고치고, 각 수정은 개별 커밋으로
+  남긴 뒤 다시 검증합니다.
+  "qa", "QA", "test this site", "find bugs", "test and fix",
+  "fix what's broken" 요청에 사용합니다.
+  기능이 테스트할 준비가 되었거나 "does this work?"라고 물을 때 먼저 제안합니다.
+  세 가지 단계가 있습니다: Quick(핵심/높음만), Standard(+ 중간), Exhaustive(+ 외형).
+  전후 상태 점수, 수정 근거, 출고 준비 요약을 제공합니다. 보고만 원하면 `/qa-only`
+  를 사용합니다.
 allowed-tools:
   - Bash
   - Read

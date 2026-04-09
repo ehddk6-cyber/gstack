@@ -1,11 +1,11 @@
----
-name: land-and-deploy
+name: 병합·배포
 version: 1.0.0
 description: |
-  Land and deploy workflow. Merges the PR, waits for CI and deploy,
-  verifies production health via canary checks. Takes over after /ship
-  creates the PR. Use when: "merge", "land", "deploy", "merge and verify",
-  "land it", "ship it to production".
+  PR을 병합하고 배포까지 마무리하는 워크플로입니다. CI와 배포를 기다린 뒤,
+  카나리 점검으로 운영 상태를 확인합니다. `/ship`이 PR을 만든 뒤 이어서
+  사용합니다.
+  "merge", "land", "deploy", "merge and verify", "land it",
+  "ship it to production" 요청에 사용합니다.
 allowed-tools:
   - Bash
   - Read

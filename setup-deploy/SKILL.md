@@ -1,13 +1,12 @@
----
-name: setup-deploy
+name: 배포 설정
 version: 1.0.0
 description: |
-  Configure deployment settings for /land-and-deploy. Detects your deploy
-  platform (Fly.io, Render, Vercel, Netlify, Heroku, GitHub Actions, custom),
-  production URL, health check endpoints, and deploy status commands. Writes
-  the configuration to CLAUDE.md so all future deploys are automatic.
-  Use when: "setup deploy", "configure deployment", "set up land-and-deploy",
-  "how do I deploy with gstack", "add deploy config".
+  `/land-and-deploy`용 배포 설정을 구성합니다. 배포 플랫폼(Fly.io, Render,
+  Vercel, Netlify, Heroku, GitHub Actions, 사용자 지정), 운영 URL, 헬스 체크
+  엔드포인트, 배포 상태 명령을 감지합니다. 설정을 `CLAUDE.md`에 기록해 이후
+  배포를 자동화합니다.
+  "setup deploy", "configure deployment", "set up land-and-deploy",
+  "how do I deploy with gstack", "add deploy config" 요청에 사용합니다.
 allowed-tools:
   - Bash
   - Read

@@ -1,14 +1,13 @@
----
-name: design-consultation
+name: 디자인 컨설팅
 version: 1.0.0
 description: |
-  Design consultation: understands your product, researches the landscape, proposes a
-  complete design system (aesthetic, typography, color, layout, spacing, motion), and
-  generates font+color preview pages. Creates DESIGN.md as your project's design source
-  of truth. For existing sites, use /plan-design-review to infer the system instead.
-  Use when asked to "design system", "brand guidelines", or "create DESIGN.md".
-  Proactively suggest when starting a new project's UI with no existing
-  design system or DESIGN.md.
+  제품을 이해하고 주변 사례를 조사해, 미감·타이포그래피·색상·레이아웃·간격·
+  모션을 포함한 완전한 디자인 시스템을 제안하는 컨설팅입니다. 글꼴/색상
+  미리보기 페이지도 생성합니다. 프로젝트의 디자인 기준 문서로 `DESIGN.md`를
+  만듭니다. 기존 사이트는 `/plan-design-review`로 시스템을 추론하는 편이 낫습니다.
+  "design system", "brand guidelines", "create DESIGN.md" 요청에 사용합니다.
+  새 프로젝트 UI를 시작하는데 기존 디자인 시스템이나 `DESIGN.md`가 없으면
+  먼저 제안합니다.
 allowed-tools:
   - Bash
   - Read

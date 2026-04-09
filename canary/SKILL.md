@@ -1,12 +1,11 @@
----
-name: canary
+name: 카나리 모니터링
 version: 1.0.0
 description: |
-  Post-deploy canary monitoring. Watches the live app for console errors,
-  performance regressions, and page failures using the browse daemon. Takes
-  periodic screenshots, compares against pre-deploy baselines, and alerts
-  on anomalies. Use when: "monitor deploy", "canary", "post-deploy check",
-  "watch production", "verify deploy".
+  배포 후 카나리 모니터링입니다. browse 데몬으로 운영 중인 앱의 콘솔 오류,
+  성능 회귀, 페이지 실패를 감시합니다. 주기적으로 스크린샷을 찍고 배포 전
+  기준선과 비교해 이상 징후를 알려줍니다.
+  "monitor deploy", "canary", "post-deploy check", "watch production",
+  "verify deploy" 요청에 사용합니다.
 allowed-tools:
   - Bash
   - Read

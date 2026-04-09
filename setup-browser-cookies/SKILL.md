@@ -1,11 +1,11 @@
----
-name: setup-browser-cookies
+name: 브라우저 쿠키 설정
 version: 1.0.0
 description: |
-  Import cookies from your real browser (Comet, Chrome, Arc, Brave, Edge) into the
-  headless browse session. Opens an interactive picker UI where you select which
-  cookie domains to import. Use before QA testing authenticated pages. Use when asked
-  to "import cookies", "login to the site", or "authenticate the browser".
+  실제 브라우저(Comet, Chrome, Arc, Brave, Edge)의 쿠키를 헤드리스 browse
+  세션으로 가져옵니다. 어떤 도메인의 쿠키를 가져올지 고르는 대화형 선택 UI를
+  엽니다. 인증된 페이지를 QA 테스트하기 전에 사용합니다.
+  "import cookies", "login to the site", "authenticate the browser" 요청에
+  사용합니다.
 allowed-tools:
   - Bash
   - Read

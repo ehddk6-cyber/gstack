@@ -1,12 +1,11 @@
----
-name: freeze
+name: 편집 고정
 version: 0.1.0
 description: |
-  Restrict file edits to a specific directory for the session. Blocks Edit and
-  Write outside the allowed path. Use when debugging to prevent accidentally
-  "fixing" unrelated code, or when you want to scope changes to one module.
-  Use when asked to "freeze", "restrict edits", "only edit this folder",
-  or "lock down edits".
+  세션 동안 파일 편집을 특정 디렉터리로 제한합니다. 허용된 경로 밖에서는
+  Edit와 Write를 막습니다. 디버깅 중에 관련 없는 코드를 실수로 고치는 일을
+  막거나, 변경 범위를 한 모듈로 좁히고 싶을 때 사용합니다.
+  "freeze", "restrict edits", "only edit this folder", "lock down edits"
+  요청에 사용합니다.
 allowed-tools:
   - Bash
   - Read

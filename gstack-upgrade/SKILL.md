@@ -1,10 +1,9 @@
----
-name: gstack-upgrade
+name: gstack 업그레이드
 version: 1.1.0
 description: |
-  Upgrade gstack to the latest version. Detects global vs vendored install,
-  runs the upgrade, and shows what's new. Use when asked to "upgrade gstack",
-  "update gstack", or "get latest version".
+  gstack을 최신 버전으로 업그레이드합니다. 전역 설치와 내장 설치를 구분해
+  감지하고, 업그레이드를 실행한 뒤 새로 바뀐 내용을 보여줍니다.
+  "upgrade gstack", "update gstack", "get latest version" 요청에 사용합니다.
 allowed-tools:
   - Bash
   - Read

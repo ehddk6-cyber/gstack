@@ -1,11 +1,10 @@
----
-name: review
+name: PR 사전 검토
 version: 1.0.0
 description: |
-  Pre-landing PR review. Analyzes diff against the base branch for SQL safety, LLM trust
-  boundary violations, conditional side effects, and other structural issues. Use when
-  asked to "review this PR", "code review", "pre-landing review", or "check my diff".
-  Proactively suggest when the user is about to merge or land code changes.
+  머지 전에 PR을 검토합니다. base 브랜치 대비 diff를 분석해 SQL 안전성, LLM
+  신뢰 경계 위반, 조건부 사이드 이펙트, 기타 구조적 문제를 찾습니다.
+  "review this PR", "code review", "pre-landing review", "check my diff"
+  요청에 사용합니다. 코드 변경을 머지하거나 반영하려는 시점이면 먼저 제안합니다.
 allowed-tools:
   - Bash
   - Read
